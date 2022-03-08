@@ -1,1 +1,1 @@
-Welcome to the web-app-from-scratch-2122 wiki!
+Dit is de wiki voor mijn single page app, hierin beschrijf ik het proces. Ik heb gekozen voor de Rijksmuseum api. 
