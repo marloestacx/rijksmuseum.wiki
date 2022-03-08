@@ -1,1 +1,0 @@
-Modules, key up werkte niet meer, vast met globale data variable 
