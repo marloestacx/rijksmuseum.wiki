@@ -7,7 +7,7 @@ Voor de modules heb ik een activity diagram gemaakt zodat je duidelijk kan zien 
 <img src="https://github.com/marloestacx/rijksmuseum/wiki/images/AD1.png">
 
 Tijdens de feedback hebben we de activity diagram besproken en op basis daarvan heb ik een nieuwe gemaakt
-<img src="https://github.com/marloestacx/rijksmuseum/wiki/images/AD2.png">
+<img src="https://github.com/marloestacx/rijksmuseum/wiki/images/ActivityDiagram.png">
 # Week 3
 In de 3de en laatste week ben ik bezig geweest met een hash toevoegen als je zoekt. De hash werkt met een micro library genaamd routie, omdat er erg weinig over op de website stond vond ik het wel lastige hoe het nou werkte en was het ook veel zelf proberen. Na een code review heb ik nog wat aanpassingen gemaakt zoals het opsplitsen van mijn api url en geen innerHTML meer gebruiken
 
